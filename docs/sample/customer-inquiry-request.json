@@ -1,0 +1,14 @@
+{
+  "header": {
+    "trnId": "20250629143000000001",
+    "sndSysCd": "CRM001",
+    "rcvSysCd": "EAI001",
+    "trnDt": "20250629",
+    "trnTm": "143000",
+    "svcCd": "CRM001001",
+    "msgTy": "REQ"
+  },
+  "body": {
+    "custNo": "C00001"
+  }
+}

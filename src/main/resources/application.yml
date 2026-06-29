@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: eai-rest-api
+
+eai:
+  system-code: EAI001
+  allowed-sender-systems:
+    - CRM001
+    - ERP001
